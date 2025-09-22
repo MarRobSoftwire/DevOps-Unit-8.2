@@ -7,6 +7,7 @@ WORKDIR /app
 # Copy the requirements and install them if you have a requirements.txt (optional)
 # For now, we can just install Flask directly
 RUN pip install flask
+RUN pip install boto3
 
 # Copy the current directory contents into the container at /app
 COPY . /app
